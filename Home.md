@@ -16,4 +16,6 @@ Proyecto
 * Link Archivo Predicciones: https://github.com/natalia-ricaurte/Proyecto1_Grupo6/blob/main/particion_prueba_estudiantes.csv
 
 **Presentación explicación proyecto y resultados**
+* Link padlet video: https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202420-2bbr4z5cpypb3bis
 
+* Presentación: https://www.canva.com/design/DAGQBdx8Hxw/S9xAehQsgrWvNEP4bCAzjQ/edit?utm_content=DAGQBdx8Hxw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
