@@ -5,11 +5,8 @@ Proyecto
 * Documento:
 Pdf:
 
-* Procesamiento de datos de entrenamiento:
+* Procesamiento  y analisis de modelos de datos de entrenamiento y predicción datos de prueba:https://colab.research.google.com/drive/15KkQtg3A_aM1fYW5L1J4h00cCCPK9cMC#scrollTo=IJJZ5HQ5ERCm
 
-Link:
-
-* Procesamiento para predecir lo datos de prueba:
 Link:
 
 * Datos de prueba compartidos con la etiqueta asignada:
