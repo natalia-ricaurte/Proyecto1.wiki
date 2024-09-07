@@ -13,7 +13,7 @@ Link:
 Link:
 
 * Datos de prueba compartidos con la etiqueta asignada:
-Excel:
+https://github.com/natalia-ricaurte/Proyecto1_Grupo6/blob/main/particion_prueba_estudiantes.csv
 
 * Presentación explicación proyecto y resultados
 
