@@ -7,8 +7,6 @@ Pdf:
 
 * Procesamiento  y analisis de modelos de datos de entrenamiento y predicción datos de prueba:https://colab.research.google.com/drive/15KkQtg3A_aM1fYW5L1J4h00cCCPK9cMC#scrollTo=IJJZ5HQ5ERCm
 
-Link:
-
 * Datos de prueba compartidos con la etiqueta asignada:
 https://github.com/natalia-ricaurte/Proyecto1_Grupo6/blob/main/particion_prueba_estudiantes.csv
 
