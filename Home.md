@@ -19,3 +19,21 @@ Proyecto
 * Link padlet video: https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202420-2bbr4z5cpypb3bis
 
 * Presentación: https://www.canva.com/design/DAGQBdx8Hxw/S9xAehQsgrWvNEP4bCAzjQ/edit?utm_content=DAGQBdx8Hxw&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+Proyecto
+
+# Etapa 2. Automatización y uso de modelos de analítica de
+textos
+
+**Documento Etapa 2 Pdf:**
+
+**Creación Pipeline**
+Notebook: 
+
+**API y APP**
+Front:
+Back:
+
+** Instrucciones **
+
+
