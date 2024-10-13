@@ -25,16 +25,16 @@ Proyecto
 # Etapa 2. Automatización y uso de modelos de analítica de
 textos
 
-**Documento Etapa 2 Pdf:**
+## **Documento Etapa 2 Pdf:**
 
-**Creación Pipeline**
+## **Creación Pipeline**
 Notebook: 
 
-**API y APP**
+## **API y APP**
 Front:
 Back:
 
-** Instrucciones **
+## **Instrucciones**
 
 * Estar sobre la carpeta Etapa2:
 
