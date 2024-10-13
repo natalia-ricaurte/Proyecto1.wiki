@@ -37,7 +37,7 @@ Back:
 
 * Estar sobre la carpeta Etapa2:
 
-Ejecutar el comando: `cd Etapa2`
+     Ejecutar el comando: `cd Etapa2`
 
 * Luego, entrar a la carpeta Back:
 Ejecutar el comando: `cd Back`
