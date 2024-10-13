@@ -36,4 +36,43 @@ Back:
 
 ** Instrucciones **
 
+Estar sobre la carpeta Etapa2:
+
+Ejecutar el comando: 
+`cd Etapa2`
+Luego, entrar a la carpeta Back:
+Ejecutar el comando: 
+`cd Back`
+Crear un entorno virtual:
+Ejecutar el comando: 
+`python -m venv venv`
+
+Activar el entorno virtual:
+Para macOS o Linux:
+Ejecutar:
+`source venv/bin/activate`
+Para Windows:
+Ejecutar: 
+`.\venv\Scripts\activate`
+
+Instalar los requerimientos del proyecto:
+Ejecutar el comando:
+`pip install -r requirements.txt`
+
+Correr la API utilizando Uvicorn:
+Ejecutar el comando:
+`uvicorn app:app --reload`
+
+Abrir una nueva terminal para trabajar en el Front:
+Navegar a la carpeta Etapa2 
+ejecutando: 
+`cd Etapa2`
+
+Luego, entrar a la carpeta Front:
+Ejecutar el comando: 
+`cd Front`
+
+Correr el archivo main.py:
+Ejecutar el comando: 
+`python main.py`
 
