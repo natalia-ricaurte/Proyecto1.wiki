@@ -80,3 +80,7 @@ Abrir una nueva terminal para trabajar en el Front:
 
      Ejecutar el comando: `python main.py`
 
+## **Video**
+* Link padlet video: https://uniandes.padlet.org/mavillam/exposici-n-proyecto-anal-tica-de-texto-de-bi-202420-2bbr4z5cpypb3bis
+
+* Presentación: https://www.canva.com/design/DAGTZ04yfuM/dkScEpS41LzV4tiEL2UQLA/edit?utm_content=DAGTZ04yfuM&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
