@@ -27,10 +27,12 @@ textos
 ## **Documento Etapa 2 Pdf:**
 
 ## **Creación Pipeline**
-Notebook: 
+Notebook: https://github.com/natalia-ricaurte/Proyecto1/blob/main/Etapa2/Back/CreacionPipline.ipynb
 
 ## **API y APP**
-Front:
+
+Front:https://github.com/natalia-ricaurte/Proyecto1/tree/main/Etapa2/Front
+
 Back: https://github.com/natalia-ricaurte/Proyecto1/tree/main/Etapa2/Back
 
 ## **Instrucciones**
