@@ -47,10 +47,10 @@ Ejecutar el comando: `cd Back`
 Ejecutar el comando: `python -m venv venv`
 
 * Activar el entorno virtual: 
-* > Para macOS o Linux:
-> > Ejecutar:`source venv/bin/activate`
-* > Para Windows:
-> > Ejecutar: `.\venv\Scripts\activate`
+* Para macOS o Linux:
+Ejecutar:`source venv/bin/activate`
+* Para Windows:
+Ejecutar: `.\venv\Scripts\activate`
 
 * Instalar los requerimientos del proyecto:
 Ejecutar el comando:`pip install -r requirements.txt`
