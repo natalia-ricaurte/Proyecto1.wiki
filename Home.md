@@ -64,7 +64,7 @@ Activar el entorno virtual:
 
      Ejecutar el comando:`uvicorn app:app --reload`
 
-* Abrir una nueva terminal para trabajar en el Front:
+Abrir una nueva terminal para trabajar en el Front:
 
 * Navegar a la carpeta Etapa2 
 
