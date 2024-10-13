@@ -47,7 +47,7 @@ Back:
      
      Ejecutar el comando: `python -m venv venv`
 
-* Activar el entorno virtual:
+Activar el entorno virtual:
  
 * Para macOS o Linux:
 
