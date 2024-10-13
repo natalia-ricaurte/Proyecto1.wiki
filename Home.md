@@ -25,6 +25,7 @@ Proyecto
 textos
 
 ## **Documento Etapa 2 Pdf:**
+https://github.com/natalia-ricaurte/Proyecto1/blob/main/Proyecto%20Etapa%202.pdf
 
 ## **Creación Pipeline**
 Notebook: https://github.com/natalia-ricaurte/Proyecto1/blob/main/Etapa2/Back/CreacionPipline.ipynb
